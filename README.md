@@ -29,11 +29,7 @@ Python, pandas, NumPy, matplotlib, seaborn, scikit-learn, and Jupyter Notebook.
 - `forest_fires_prevention_project.ipynb`: full analysis and modeling
 - `forestfires.csv`: the dataset
 
-## How to Run
 
-1. Clone the repository.
-2. Install the dependencies with pip.
-3. Open the notebook in Jupyter or VS Code and run all cells.
 
 
 
